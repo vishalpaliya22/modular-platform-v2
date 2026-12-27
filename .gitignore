@@ -1,0 +1,63 @@
+# Environment and Security
+.env
+.env.*
+!.env.example
+!.env.testing.example
+auth.json
+/storage/*.key
+
+# Laravel
+/vendor/
+/public/build/
+/public/hot
+/public/storage
+/bootstrap/ssr/
+/storage/pail/
+
+# Database
+/database/*.sqlite
+/database/*.sqlite-journal
+/database/*.sqlite-wal
+/database/*.sqlite-shm
+
+# React / Node.js / TypeScript
+/node_modules/
+/dist/
+*.tsbuildinfo
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Testing
+/.phpunit.cache/
+/.phpunit.result.cache
+/coverage/
+
+# IDE and Editors
+.phpactor.json
+/.fleet/
+/.idea/
+/.nova/
+/.zed/
+/.vscode/
+
+# Shared VS Code MCP configuration
+!/.vscode/
+/.vscode/*
+!/.vscode/mcp.json
+
+# Laravel Homestead
+Homestead.json
+Homestead.yaml
+/.vagrant/
+
+# Operating System
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Temporary and Log Files
+*.log
+*.tmp
+*.bak
